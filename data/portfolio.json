@@ -1,0 +1,121 @@
+{
+  "personalInfo": {
+    "fullName": "Adrian Jul S. Marañon",
+    "initials": "AJM",
+    "title": "Information Technology Student & Aspiring Frontend Developer",
+    "tagline": "I'm a third-year Information Technology student who builds fast, accessible websites and web apps. I'm looking for a summer internship in frontend development.",
+    "taglineHighlight": "summer internship",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Portrait of Adrian Jul S. Marañon taking a selfie on a sandy beach with the sea behind him",
+    "ctaText": "See my projects",
+    "ctaLink": "#projects",
+    "secondaryCtaText": "Get in touch",
+    "secondaryCtaLink": "#contact",
+    "email": "adrianjulsmaranon@gmail.com"
+  },
+  "about": {
+    "paragraphs": [
+      "I'm an IT student in the Philippines. I like turning messy ideas into clear, usable interfaces, and I care about the details: loading speed, keyboard access, and layouts that work on small phones.",
+      "Outside class I'm part of the Information Technology Society, where I help run workshops for first-year students."
+    ],
+    "interests": [
+      "Frontend development",
+      "Accessibility",
+      "UX research",
+      "Hiking",
+      "Trying new coffee shops"
+    ],
+    "goals": "To land a summer internship in frontend development, grow into a developer who ships accessible products, and keep mentoring students who are just starting out in IT."
+  },
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Svelte"
+      ]
+    },
+    {
+      "category": "Backend & Data",
+      "items": [
+        "Node.js",
+        "SQL",
+        "Firebase",
+        "Python"
+      ]
+    },
+    {
+      "category": "Design",
+      "items": [
+        "Figma",
+        "Typography",
+        "Wireframing",
+        "Usability testing"
+      ]
+    },
+    {
+      "category": "Practice",
+      "items": [
+        "Accessibility",
+        "Testing",
+        "Responsive design"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Real-Time Face Mask Compliance Checker",
+      "category": "Course",
+      "year": "2026",
+      "description": "A CSC 126 midterm project: a web app that checks in real time, from a webcam or an uploaded photo, whether people wear a face mask properly (nose and mouth covered). It uses OpenCV skin segmentation and facial landmarks to handle up to four people at once.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Illustration of a laptop running the Face Mask Identifier, showing a 'mask detected' result and a 'no mask' alert",
+      "technologies": [
+        "Python",
+        "Flask",
+        "OpenCV",
+        "JavaScript"
+      ],
+      "link": "https://fluxxy-dotcom.github.io/facemask_identifier/"
+    }
+  ],
+  "education": [
+    {
+      "institution": "CSU-Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "2023–2027",
+      "description": "Coursework focused on software development and information systems.",
+      "highlights": [
+        "Data Structures",
+        "Databases",
+        "Web Systems"
+      ]
+    },
+    {
+      "institution": "Online certificate program",
+      "program": "UX Design Certificate",
+      "years": "2025",
+      "description": "An online certificate covering user research, wireframing, and usability testing.",
+      "highlights": [
+        "Figma",
+        "Research"
+      ]
+    }
+  ],
+  "socialLinks": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/fluxxy-dotcom"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/adrian-jul-mara%C3%B1on-71106b456"
+    }
+  ],
+  "footer": {
+    "text": "Built with HTML, CSS, and JavaScript."
+  }
+}
